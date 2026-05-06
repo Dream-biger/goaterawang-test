@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <!-- Basic -->
+  <meta charset="utf-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <!-- Mobile Metas -->
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+  <!-- Site Metas -->
+  <meta name="keywords" content="" />
+  <meta name="description" content="" />
+  <meta name="author" content="" />
+  <link rel="shortcut icon" href="img/LOGO/LOGO HIJAU BG KOSONG.png" type="">
+
+  <title> Goa Terawang EcoPark </title>
+
+
+  <!-- bootstrap core css -->
+  <link rel="stylesheet" type="text/css" href="css/bootstrap.css"/>
+
+  <!-- fonts style -->
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&display=swap" rel="stylesheet">
+
+  <!--owl slider stylesheet -->
+  <link rel="stylesheet" type="text/css" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css" />
+
+  <!-- font awesome style -->
+  <link href="css/font-awesome.min.css" rel="stylesheet" />
+<!-- Link Font Awesome versi terbaru -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+
+  <!-- Custom styles for this template -->
+  <link href="css/style.css" rel="stylesheet" />
+  <!-- responsive style -->
+  <link href="css/responsive.css" rel="stylesheet" />
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+  <link rel="stylesheet" href="/goaterawang/css/chatbot-widget.css">
+
+</head>
+<style>
+  /* Rating + Meta */
+.rating-row {
+  display: flex;
+  align-items: center;
+  margin-top: 10px;
+  font-size: 14px;
+  color: #ffce00;
+  justify-content: space-between;
+}
+
+.stars {
+  font-size: 16px;
+  letter-spacing: 1px;
+}
+
+.review-meta {
+  font-size: 12px;
+  color: #bbb;
+}
+
+.label-baru {
+  background-color: #fff;
+  color: #000;
+  font-size: 10px;
+  padding: 2px 6px;
+  border-radius: 3px;
+  margin-left: 8px;
+  font-weight: bold;
+}
+
+/* Galeri foto dalam satu baris, geser jika banyak */
+.gbr-review {
+  display: flex;
+  gap: 6px;
+  margin-top: 10px;
+  overflow-x: auto;
+}
+
+.gbr-review img {
+  width: 90px;
+  height: 90px;
+  object-fit: cover;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  flex-shrink: 0;
+}
+
+/* Like bar bawah */
+.like-row {
+  margin-top: 10px;
+  font-size: 14px;
+  color: #666;
+}
+
+</style>
+<body class="sub_page">
+
+  <div class="hero_area">
+    <!-- header section strats -->
+    <header class="header_section">
+      <div class="header_top">
+        <div class="container-fluid ">
+          <div class="contact_nav">
+            <a href="">
+              <i class="fa fa-phone" aria-hidden="true"></i>
+              <span>
+                Call : +62 82339505511
+              </span>
+            </a>
+            <a href="goaterawangecopark@gmail.com">
+              <i class="fa fa-envelope" aria-hidden="true"></i>
+              <span>
+                Email : goaterawangecopark@gmail.com
+              </span>
+            </a>
+            <a href="">
+              <i class="fa-brands fa-instagram" aria-hidden="true"></i>
+              <span>
+                Instagram
+              </span>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="header_bottom">
+        <div class="container-fluid">
+          <nav class="navbar navbar-expand-lg custom_nav-container ">
+            <a class="navbar-brand" href="index.php">
+              <img src="img/LOGO/LOGO HIJAU BG KOSONG.png" alt="Logo" width="50" height="50" class="me-2">
+              <span>
+                Goa Terawang EcoPark
+              </span>
+            </a>
+
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+              <span class=""> </span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+              <ul class="navbar-nav  ">
+                <li class="nav-item">
+                  <a class="nav-link" href="index.php">Home </a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="fasilitas.php">Fasilitas</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="galeri.php">Galeri</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="paket.php">Paket Wisata</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="about.html"> About</a>
+                </li>
+                <li class="nav-item active">
+                  <a class="nav-link" href="contact.html">Review<span class="sr-only">(current)</span></a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="admin/login.php"> <i class="fa fa-user" aria-hidden="true"></i> Admin</a>
+                </li>
+                <form class="form-inline">
+                  <button class="btn  my-2 my-sm-0 nav_search-btn" type="submit">
+                    <i class="fa fa-search" aria-hidden="true"></i>
+                  </button>
+                </form>
+              </ul>
+            </div>
+          </nav>
+        </div>
+      </div>
+    </header>
+    <!-- end header section -->
+  </div>
+
+  <!---->
+  
+  <!-- contact section -->
+  <section class="contact_section layout_padding-top">
+    <div class="container-fluid">
+      <div class="row">
+        <div class="col-lg-4 col-md-5 offset-md-1">
+          <div class="heading_container">
+            <h2>
+              Berikan Ulasan Anda
+            </h2>
+          </div>
+        </div>
+      </div>
+      <div class="row">
+        <div class="col-lg-4 col-md-5 offset-md-1">
+          <div class="form_container">
+            <form method="post" enctype="multipart/form-data" action="saran/tambah_aksi.php">
+              <div>
+                <input name="nama" type="text" placeholder="Your Name" />
+              </div>
+              <div>
+                <input name="email" type="email" placeholder="Email" />
+              </div>
+              <div>
+                <input name="pesan" type="text" class="message-box" placeholder="Message" />
+              </div>
+              <div>
+                <input name="gambar" type="file" accept="img/*"/>
+              </div>
+              <div class="btn_box">
+                <button>
+                  SEND
+                </button>
+              </div>
+            </form>
+          </div>
+        </div>
+        <div class="col-lg-7 col-md-6 px-0">
+          <div class="map_container">
+            <div class="map">
+              <iframe 
+               src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3496.294197846609!2d111.19255377438351!3d-6.961571793038914!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e77498e0a22d56d%3A0x5620d3b0dd949b8b!2sGoa%20Terawang%20Eco%20Park!5e1!3m2!1sid!2sid!4v1741494201211!5m2!1sid!2sid" 
+              width="100%" 
+              height="400" 
+              style="border:0;" 
+              allowfullscreen="" 
+              loading="lazy">
+            </iframe>
+            
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- end contact section -->
+  <div class="box2">
+    <div class="client_id">
+      <div class="img-box">
+        <img src="path_to_avatar.jpg" alt="user photo">
+      </div>
+      <div class="name">
+        <h6>Putri R</h6>
+        <p>Local Guide · 39 ulasan · 171 foto</p>
+      </div>
+    </div>
+  
+    <div class="rating-row">
+      <div class="stars">⭐⭐⭐⭐⭐</div>
+      <div class="review-meta">· seminggu lalu <span class="label-baru">BARU</span></div>
+    </div>
+  
+    <div class="detail-teks">
+      Biaya masuk perorang 10rb, parkir motor 2rb. Harga makanan di kafe goa sangat terjangkau...
+    </div>
+  
+    <div class="gbr-review">
+      <img src="uploads/foto1.jpg" alt="Foto 1">
+      <img src="uploads/foto2.jpg" alt="Foto 2">
+      <img src="uploads/foto3.jpg" alt="Foto 3">
+    </div>
+  
+    <div class="like-row">
+      ❤️ <span>3</span>
+    </div>
+  </div>
+  
+<!-- info section -->
+
+<section class="info_section layout_padding2">
+  <div class="container">
+    <div class="row">
+      <div class="col-md-6 col-lg-3 info_col">
+        <div class="info_contact">
+          <h4>
+            Address
+          </h4>
+          <div class="contact_link_box">
+            <a href="https://maps.app.goo.gl/f6FCAvZAo7y5eGgh8">
+              <i class="fa fa-map-marker" aria-hidden="true"></i>
+              <span>
+                Location
+              </span>
+            </a>
+            <a href="https://l.instagram.com/?u=https%3A%2F%2Fwa.me%2Fmessage%2FXCKILPKYEE7CL1%3Ffbclid%3DPAZXh0bgNhZW0CMTEAAaZC9ta9cto6vcJnAAm72tdOFt6ucA_hQXq4l9xqhLtTIWZ46tYsuTX-Jkw_aem_iC2SzdtHAEeZIjIjS3jkCw&e=AT1MXzVb-9ervCDJG5xSe0a61A3LTPfS9KR9hD4Oo2U2otmvUJEhaBaguL_5glT6MdsrIMajDaFEriVq_jHfcYIV0N7du0IdHLC97FI">
+              <i class="fa fa-phone" aria-hidden="true"></i>
+              <span>
+                Call +62 82339505511
+              </span>
+            </a>
+            <a href="mailto:goaterawangecopark@gmail.com">
+              <i class="fa fa-envelope" aria-hidden="true"></i>
+              <span>
+                goaterawangecopark@gmail.com
+              </span>
+            </a>
+          </div>
+        </div>
+        <div class="info_social">
+          <a href="https://www.facebook.com/profile.php?id=61571196638301">
+            <i class="fa-brands fa-facebook" aria-hidden="true"></i>
+          </a>
+          <a href="https://l.instagram.com/?u=https%3A%2F%2Fwa.me%2Fmessage%2FXCKILPKYEE7CL1%3Ffbclid%3DPAZXh0bgNhZW0CMTEAAaZC9ta9cto6vcJnAAm72tdOFt6ucA_hQXq4l9xqhLtTIWZ46tYsuTX-Jkw_aem_iC2SzdtHAEeZIjIjS3jkCw&e=AT1MXzVb-9ervCDJG5xSe0a61A3LTPfS9KR9hD4Oo2U2otmvUJEhaBaguL_5glT6MdsrIMajDaFEriVq_jHfcYIV0N7du0IdHLC97FI">
+            <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+          </a>
+          <a href="https://www.tiktok.com/@goaterawangecopark?is_from_webapp=1&sender_device=pc">
+            <i class="fa-brands fa-tiktok" aria-hidden="true"></i>
+          </a>
+          <a href="https://www.instagram.com/goaterawang.ecopark?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==">
+            <i class="fa-brands fa-instagram" aria-hidden="true"></i>
+          </a>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-3 info_col">
+        <div class="info_detail">
+          <h4>
+            Tiket
+          </h4>
+          <p>
+            Tiket masuk: Rp 10.000
+          </p>
+          <h4>Parkir</h4>
+          <ul>
+          <li>Motor: 2000</li>
+          <li>Mobil: 5000</li>
+          <li>Bus Sedang: 15000</li>
+          <li>Bus Besar: 25.000</li>
+        </ul>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-2 mx-auto info_col">
+        <div class="info_link_box">
+          <h4>
+            Links
+          </h4>
+          <div class="info_links">
+            <a class="active" href="index.php">
+              <img src="images/nav-bullet.png" alt="">
+              Home
+            </a>
+            <a class="" href="about.html">
+              <img src="images/nav-bullet.png" alt="">
+              About
+            </a>
+            <a class="" href="fasilitas.php">
+              <img src="images/nav-bullet.png" alt="">
+              Fasilitas
+            </a>
+            <a class="" href="contact.html">
+              <img src="images/nav-bullet.png" alt="">
+              Contact 
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-3 info_col">
+        <div class="info_detail">
+          <h4>
+            Contak Us
+          </h4>
+          <p>
+            Silahkan menghubungi kami melalui kontak yang tertera
+          </p>
+          
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- end info section -->
+  <!-- footer section -->
+  <section class="footer_section">
+    <div class="container">
+      <p>
+        &copy; <span id="displayYear"></span> All Rights Reserved By
+        <a href="index.php">Goa Terawang EcoPark</a>
+      </p>
+    </div>
+  </section>
+  <!-- footer section -->
+
+  <!-- jQery -->
+  <script type="text/javascript" src="js/jquery-3.4.1.min.js"></script>
+  <!-- popper js -->
+  <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.0/dist/umd/popper.min.js" integrity="sha384-Q6E9RHvbIyZFJoft+2mJbHaEWldlvI9IOYy5n3zV9zzTtmI3UksdQRVvoxMfooAo" crossorigin="anonymous">
+  </script>
+  <!-- bootstrap js -->
+  <script type="text/javascript" src="js/bootstrap.js"></script>
+  <!-- owl slider -->
+  <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js">
+  </script>
+  <!-- custom js -->
+  <script type="text/javascript" src="js/custom.js"></script>
+  <!-- Google Map -->
+  <script src="https://maps.googleapis.com/maps/api/js?key=AIzaSyCh39n5U-4IoWpsVGUHWdqB6puEkhRLdmI&callback=myMap">
+  </script>
+  <!-- End Google Map -->
+  <!-- Chat Widget JS -->
+  <script src="js/chat_widget.js"></script>
+<script src="/goaterawang/js/chatbot-widget.js"></script>
+</body>
+
+</html>

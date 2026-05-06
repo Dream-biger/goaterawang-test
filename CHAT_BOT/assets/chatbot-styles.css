@@ -1,0 +1,427 @@
+/* Chatbot Full Screen Styles */
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #123, #275d3b);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.chat {
+    width: 420px;
+    height: 760px;
+    background: #fff;
+    border-radius: 26px;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.25);
+}
+
+.top {
+    background: linear-gradient(135deg, #2d8b57, #1e5a3a);
+    color: #fff;
+    padding: 16px;
+}
+
+.brand {
+    font-size: 22px;
+    font-weight: 700;
+}
+
+.sub {
+    font-size: 12px;
+    opacity: 0.9;
+}
+
+.quick {
+    display: flex;
+    gap: 8px;
+    padding: 10px;
+    background: #f4faf6;
+    overflow-x: auto;
+    flex-wrap: wrap;
+}
+
+.quick button {
+    border: none;
+    padding: 8px 12px;
+    border-radius: 30px;
+    background: #e5f4ea;
+    cursor: pointer;
+    font-size: 12px;
+    transition: all 0.2s;
+    white-space: nowrap;
+}
+
+.quick button:hover {
+    background: #2d8b57;
+    color: white;
+}
+
+.msgs {
+    flex: 1;
+    padding: 14px;
+    overflow-y: auto;
+    background: #f8fbf9;
+}
+
+.row {
+    display: flex;
+    align-items: flex-end;
+    margin: 10px 0;
+    gap: 8px;
+}
+
+.row.user {
+    justify-content: flex-end;
+}
+
+.avatar {
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #e8efe9;
+    font-size: 18px;
+    flex-shrink: 0;
+}
+
+.bubble {
+    max-width: 75%;
+    padding: 12px;
+    border-radius: 18px;
+    background: #fff;
+    border: 1px solid #e5ece8;
+    word-wrap: break-word;
+    line-height: 1.5;
+}
+
+.user .bubble {
+    background: #2d8b57;
+    color: #fff;
+    border: none;
+}
+
+.bubble-text {
+    white-space: pre-wrap;
+    word-break: break-word;
+}
+
+.options-container {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 8px;
+    margin-top: 8px;
+}
+
+.option-btn {
+    background: #f0f0f0;
+    border: 1px solid #ddd;
+    padding: 10px;
+    border-radius: 8px;
+    cursor: pointer;
+    text-align: left;
+    transition: all 0.2s;
+    font-size: 13px;
+}
+
+.option-btn:hover {
+    background: #e8f5e9;
+    border-color: #2d8b57;
+    transform: translateX(4px);
+}
+
+.option-name {
+    font-weight: bold;
+    color: #2d8b57;
+    margin-bottom: 4px;
+}
+
+.option-desc {
+    font-size: 12px;
+    color: #666;
+    margin-bottom: 4px;
+}
+
+.option-price {
+    font-weight: bold;
+    color: #d32f2f;
+    font-size: 12px;
+}
+
+/* Styling untuk Google Maps button */
+.option-btn.maps-btn {
+    background: linear-gradient(135deg, #e8f5e9 0%, #c8e6c9 100%) !important;
+    border: 2px solid #25D366 !important;
+    color: #25D366 !important;
+    padding: 16px !important;
+    text-align: center;
+    transition: all 0.3s ease;
+}
+
+.option-btn.maps-btn:hover {
+    background: linear-gradient(135deg, #c8e6c9 0%, #a5d6a7 100%) !important;
+    border-color: #1c7f3c !important;
+    transform: scale(1.02);
+}
+
+.input {
+    display: flex;
+    padding: 12px;
+    gap: 8px;
+    border-top: 1px solid #eee;
+    background: white;
+}
+
+.input input {
+    flex: 1;
+    padding: 12px;
+    border-radius: 14px;
+    border: 1px solid #ddd;
+    outline: none;
+    font-size: 14px;
+}
+
+.input input:focus {
+    border-color: #2d8b57;
+}
+
+.input button {
+    border: none;
+    background: #2d8b57;
+    color: #fff;
+    padding: 12px 16px;
+    border-radius: 14px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: all 0.2s;
+}
+
+.input button:hover {
+    background: #1e5a3a;
+}
+
+.card {
+    border: 1px solid #e5ece8;
+    border-radius: 18px;
+    padding: 12px;
+    margin: 8px 0;
+    background: #f9f9f9;
+}
+
+.card b {
+    color: #2d8b57;
+    display: block;
+    margin-bottom: 6px;
+}
+
+.card-desc {
+    font-size: 13px;
+    color: #666;
+    margin-bottom: 6px;
+    line-height: 1.4;
+}
+
+.card-price {
+    font-weight: bold;
+    color: #d32f2f;
+    margin-bottom: 8px;
+}
+
+.wa {
+    display: inline-block;
+    margin-top: 8px;
+    padding: 8px 12px;
+    background: #25D366;
+    color: #fff;
+    border-radius: 12px;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: bold;
+    transition: all 0.2s;
+}
+
+.wa:hover {
+    background: #20ba58;
+    transform: scale(1.05);
+}
+
+/* Modal untuk detail paket */
+.paket-modal {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.6);
+    z-index: 9999;
+    align-items: center;
+    justify-content: center;
+}
+
+.paket-modal-content {
+    background: white;
+    border-radius: 12px;
+    max-width: 500px;
+    width: 90%;
+    max-height: 80vh;
+    overflow-y: auto;
+    padding: 20px;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.3);
+    position: relative;
+}
+
+.paket-modal-close {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background: none;
+    border: none;
+    font-size: 28px;
+    cursor: pointer;
+    color: #999;
+    padding: 0;
+    width: 30px;
+    height: 30px;
+}
+
+.paket-modal-header {
+    border-bottom: 2px solid #2d8b57;
+    padding-bottom: 15px;
+    margin-bottom: 15px;
+}
+
+.paket-modal-title {
+    font-size: 18px;
+    font-weight: bold;
+    color: #2d8b57;
+    margin-bottom: 8px;
+}
+
+.paket-modal-meta {
+    font-size: 12px;
+    color: #666;
+    margin-bottom: 5px;
+}
+
+.paket-modal-meta-item {
+    display: inline-block;
+    margin-right: 15px;
+}
+
+.paket-modal-price {
+    font-size: 20px;
+    font-weight: bold;
+    color: #d32f2f;
+    margin-top: 10px;
+}
+
+.paket-modal-included {
+    margin-top: 15px;
+}
+
+.paket-modal-included-title {
+    font-weight: bold;
+    color: #2d8b57;
+    margin-bottom: 10px;
+    font-size: 14px;
+}
+
+.paket-modal-included-list {
+    list-style: none;
+    padding-left: 0;
+    font-size: 13px;
+    color: #555;
+}
+
+.paket-modal-included-list li {
+    padding: 5px 0;
+    padding-left: 20px;
+    position: relative;
+}
+
+.paket-modal-included-list li:before {
+    content: "✓";
+    position: absolute;
+    left: 0;
+    color: #2d8b57;
+    font-weight: bold;
+}
+
+.paket-modal-action {
+    margin-top: 20px;
+    display: flex;
+    gap: 10px;
+}
+
+.paket-order-btn {
+    background: #25D366;
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: bold;
+    transition: all 0.2s;
+    flex: 1;
+}
+
+.paket-order-btn:hover {
+    background: #20ba58;
+}
+
+/* Typing Indicator Animation */
+.typing-bubble {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    padding: 12px 16px !important;
+}
+
+.typing-bubble span {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background-color: #999;
+    animation: typing 1.4s infinite;
+}
+
+.typing-bubble span:nth-child(2) {
+    animation-delay: 0.2s;
+}
+
+.typing-bubble span:nth-child(3) {
+    animation-delay: 0.4s;
+}
+
+@keyframes typing {
+    0%, 60%, 100% {
+        opacity: 0.5;
+        transform: translateY(0);
+    }
+    30% {
+        opacity: 1;
+        transform: translateY(-10px);
+    }
+}
+
+@media (max-width: 480px) {
+    .chat {
+        width: calc(100vw - 20px);
+        height: calc(100vh - 20px);
+        max-height: 90vh;
+    }
+    
+    .paket-modal-content {
+        width: 95%;
+        max-height: 90vh;
+    }
+}

@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contoh Website dengan Chatbot Widget - Goa Terawang</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+        }
+        
+        header {
+            background: linear-gradient(135deg, #2d8b57, #1e5a3a);
+            color: white;
+            padding: 40px 20px;
+            text-align: center;
+        }
+        
+        header h1 {
+            font-size: 32px;
+            margin-bottom: 10px;
+        }
+        
+        header p {
+            font-size: 16px;
+            opacity: 0.9;
+        }
+        
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+        
+        .content {
+            background: white;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            margin-bottom: 30px;
+        }
+        
+        .content h2 {
+            color: #2d8b57;
+            margin-bottom: 15px;
+            font-size: 24px;
+        }
+        
+        .content p {
+            margin-bottom: 15px;
+            line-height: 1.8;
+            color: #666;
+        }
+        
+        .highlight {
+            background: #f0f7f4;
+            padding: 15px;
+            border-left: 4px solid #2d8b57;
+            margin: 20px 0;
+            border-radius: 4px;
+        }
+        
+        .code {
+            background: #f5f5f5;
+            padding: 15px;
+            border-radius: 4px;
+            overflow-x: auto;
+            margin: 15px 0;
+            font-family: 'Courier New', monospace;
+            font-size: 13px;
+            border: 1px solid #ddd;
+        }
+        
+        footer {
+            background: #f8f8f8;
+            padding: 30px 20px;
+            text-align: center;
+            color: #666;
+            border-top: 1px solid #ddd;
+            margin-top: 50px;
+        }
+        
+        .feature-list {
+            list-style: none;
+            margin: 20px 0;
+        }
+        
+        .feature-list li {
+            padding: 10px 0;
+            padding-left: 30px;
+            position: relative;
+            color: #555;
+        }
+        
+        .feature-list li:before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            color: #2d8b57;
+            font-weight: bold;
+            font-size: 18px;
+        }
+    </style>
+</head>
+<body>
+    <!-- CHATBOT WIDGET - Cukup tambahkan 1 baris script ini -->
+    <script src="http://127.0.0.1:5000/../assets/chatbot-widget.js"></script>
+    <!-- Jika URL berbeda, ubah path di atas -->
+    
+    <header>
+        <h1>🌿 Goa Terawang Eco Park</h1>
+        <p>Destinasi Wisata Alam Terbaik di Blora</p>
+    </header>
+    
+    <div class="container">
+        <div class="content">
+            <h2>Selamat Datang di Website Kami</h2>
+            <p>Ini adalah contoh website dengan Chatbot Widget yang sudah terintegrasi di pojok kanan bawah. Widget chatbot akan otomatis muncul dan siap membantu pengunjung!</p>
+            
+            <div class="highlight">
+                <strong>💡 Tips:</strong> Klik bubble chat di pojok kanan bawah untuk memulai percakapan dengan chatbot kami. Chatbot kami siap membantu 24/7!
+            </div>
+        </div>
+        
+        <div class="content">
+            <h2>Fitur Widget Chatbot</h2>
+            <ul class="feature-list">
+                <li>Tampil otomatis di pojok kanan bawah</li>
+                <li>Bisa dibuka dan ditutup dengan mudah</li>
+                <li>Mendukung Bahasa Indonesia dan Bahasa Jawa</li>
+                <li>Menampilkan daftar wahana dengan harga</li>
+                <li>Tampil daftar paket wisata dengan tombol pesan WA</li>
+                <li>Responsive untuk semua ukuran layar</li>
+                <li>Tidak mengganggu tampilan website Anda</li>
+            </ul>
+        </div>
+        
+        <div class="content">
+            <h2>Cara Mengintegrasikan di Website Anda</h2>
+            <p>Sangat mudah! Cukup tambahkan 1 baris code sebelum closing tag <code>&lt;/body&gt;</code> di file HTML Anda:</p>
+            
+            <div class="code">
+&lt;script src="http://localhost/CHAT_BOT/assets/chatbot-widget.js"&gt;&lt;/script&gt;
+            </div>
+            
+            <p><strong>Atau jika menggunakan server production:</strong></p>
+            
+            <div class="code">
+&lt;script src="https://yourdomain.com/chatbot/assets/chatbot-widget.js"&gt;&lt;/script&gt;
+            </div>
+            
+            <p>Itu saja! Chatbot akan otomatis muncul di website Anda.</p>
+        </div>
+        
+        <div class="content">
+            <h2>Kontak & Informasi</h2>
+            <p>Pertanyakan langsung ke chatbot kami tentang:</p>
+            <ul class="feature-list">
+                <li>Harga tiket masuk</li>
+                <li>Jam operasional</li>
+                <li>Wahana yang tersedia</li>
+                <li>Paket wisata menarik</li>
+                <li>Lokasi dan arah perjalanan</li>
+                <li>Fasilitas yang ada</li>
+                <li>Informasi parkir</li>
+                <li>Hubungi kami langsung</li>
+            </ul>
+        </div>
+        
+        <div class="highlight">
+            <h3 style="margin-bottom: 10px; color: #2d8b57;">📞 Hubungi Langsung</h3>
+            <p>WhatsApp: <strong>+62 812-3456-7890</strong></p>
+            <p>Telepon: <strong>+62 274-123456</strong></p>
+            <p>Email: <strong>goaterawang@gmail.com</strong></p>
+        </div>
+    </div>
+    
+    <footer>
+        <p>&copy; 2024 Goa Terawang Eco Park. Semua hak dilindungi.</p>
+        <p style="margin-top: 10px; font-size: 12px;">Chatbot Widget by Goa Terawang | Powered by Groq LLM</p>
+    </footer>
+</body>
+</html>

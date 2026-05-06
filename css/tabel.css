@@ -1,0 +1,176 @@
+body {
+    background-color: #a9baa7;
+    color: #fff;
+    font-family: 'Open Sans', sans-serif;
+}
+
+.sticky-header{
+    position: relative;
+    background-color: #042102;
+    
+
+}
+
+.sidebar {
+    background-color: #042102;
+    min-height: 100vh;
+    padding-top: 20px;
+    position: fixed;
+    width: 250px;
+    transition: all 0.3s;
+   
+   
+}
+
+.sidebar .nav-link {
+    color: #ccc;
+    padding: 10px 20px;
+    display: block;
+}
+
+.sidebar .nav-link:hover {
+    background-color: #333;
+    color: #fff;
+}
+
+.card {
+    background-color: #ffff;
+    border: none;
+    border-radius: 8px;
+    padding: 20px;
+}
+
+.table-dark {
+    background-color: #ffff;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.badge {
+    font-size: 14px;
+    padding: 5px 10px;
+}
+
+main {
+    margin-left: 250px;
+    padding: 20px;
+}
+
+.tombol1 {
+    padding: 5px 10px;
+    background-color: #007bff;
+    color: white;
+    border-radius: 5px;
+    text-decoration: none;
+    margin-right: 5px;
+}
+
+.tombol1:hover {
+    background-color: #04d9ff;
+}
+td .d-flex {
+    flex-wrap: wrap;
+}
+
+
+.tomboledit, .tombolhapus {
+    min-width: 100px;
+    text-align: center;
+    padding: 6px 12px;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 500;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    border: none;
+    cursor: pointer;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.tomboledit {
+    background-color: #ffc107; /* kuning modern */
+    color: #212529;
+}
+
+.tomboledit:hover {
+    background-color: #fbff2c;
+    color: #000;
+}
+.tomboledit i, .tombolhapus i {
+    margin-right: 6px;
+}
+
+.tombolhapus {
+    background-color: #dc3545; /* merah bootstrap */
+    color: #fff;
+}
+
+.tombolhapus:hover {
+    background-color: #ff4c4c;
+    color: #fff;
+}
+@media (max-width: 768px) {
+    .tomboledit, .tombolhapus {
+        font-size: 12px;
+        padding: 6px 8px;
+        margin-bottom: 5px;
+        display: inline-block;
+        width: 100%; /* full width tombol di mobile */
+        text-align: center;
+    }
+
+    .table td {
+        white-space: normal !important;
+    }
+}
+#toggleSidebar {
+    display: none; /* disembunyikan default */
+}
+
+@media (max-width: 768px) {
+    #toggleSidebar {
+        display: block;
+        position: fixed;
+        top: 10px;
+        left: 10px;
+        z-index: 1100;
+        border: none;
+        border-radius: 5px;
+        padding: 10px;
+        font-size: 20px;
+        background-color: #28a745; /* ini hijau dari Bootstrap */
+        color: white;
+                
+    }
+}
+
+@media (max-width: 768px) {
+    .sidebar {
+        position: fixed;
+        left: -250px; /* disembunyikan dulu */
+        top: 0;
+        width: 250px;
+        height: 100%;
+        background-color: #042102;
+        z-index: 1000;
+        transition: left 0.3s ease;
+    }
+
+    .sidebar.active {
+        left: 0; /* muncul saat tombol diklik */
+    }
+
+    main {
+        margin-left: 0 !important; /* hilangkan margin kiri */
+    }
+}
+
+
+@media (max-width: 768px) {
+    main {
+        margin-top: 60px; /* supaya header burger gak tiban konten */
+    }
+}
+

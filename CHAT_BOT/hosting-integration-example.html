@@ -1,0 +1,554 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contoh Integrasi Chatbot ke Website PHP</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+        }
+        
+        header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 40px 20px;
+            text-align: center;
+        }
+        
+        header h1 {
+            margin-bottom: 10px;
+            font-size: 32px;
+        }
+        
+        header p {
+            opacity: 0.9;
+            font-size: 16px;
+        }
+        
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+        
+        .section {
+            background: white;
+            padding: 30px;
+            margin-bottom: 30px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        
+        .section h2 {
+            color: #667eea;
+            margin-bottom: 20px;
+            font-size: 24px;
+            border-bottom: 3px solid #667eea;
+            padding-bottom: 10px;
+        }
+        
+        .section p {
+            margin-bottom: 15px;
+            color: #666;
+        }
+        
+        .code-block {
+            background: #f5f5f5;
+            border-left: 4px solid #667eea;
+            padding: 15px;
+            margin: 20px 0;
+            overflow-x: auto;
+            border-radius: 4px;
+            font-family: 'Courier New', monospace;
+            font-size: 12px;
+            line-height: 1.5;
+        }
+        
+        .code-block code {
+            color: #333;
+        }
+        
+        .steps {
+            list-style: none;
+            counter-reset: step-counter;
+        }
+        
+        .steps li {
+            counter-increment: step-counter;
+            margin-bottom: 20px;
+            padding-left: 40px;
+            position: relative;
+        }
+        
+        .steps li:before {
+            content: counter(step-counter);
+            position: absolute;
+            left: 0;
+            top: 0;
+            background: #667eea;
+            color: white;
+            width: 30px;
+            height: 30px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+        }
+        
+        .highlight {
+            background: #fff3cd;
+            border-left: 4px solid #ffc107;
+            padding: 15px;
+            margin: 20px 0;
+            border-radius: 4px;
+        }
+        
+        .highlight strong {
+            color: #856404;
+        }
+        
+        .info-box {
+            background: #e7f3ff;
+            border-left: 4px solid #2196f3;
+            padding: 15px;
+            margin: 20px 0;
+            border-radius: 4px;
+        }
+        
+        .info-box strong {
+            color: #1565c0;
+        }
+        
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+        }
+        
+        table th {
+            background: #667eea;
+            color: white;
+            padding: 12px;
+            text-align: left;
+        }
+        
+        table td {
+            border-bottom: 1px solid #ddd;
+            padding: 12px;
+        }
+        
+        table tr:hover {
+            background: #f5f5f5;
+        }
+        
+        footer {
+            background: #333;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+        }
+        
+        .demo-btn {
+            display: inline-block;
+            background: #667eea;
+            color: white;
+            padding: 12px 30px;
+            border-radius: 25px;
+            text-decoration: none;
+            margin-top: 20px;
+            transition: all 0.3s;
+        }
+        
+        .demo-btn:hover {
+            background: #764ba2;
+            transform: translateY(-2px);
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>🤖 Integrasi Chatbot ke Website</h1>
+        <p>Panduan Praktis untuk Website PHP MySQL</p>
+    </header>
+    
+    <div class="container">
+        <!-- Section 1 -->
+        <div class="section">
+            <h2>📋 Ringkas Proses Integrasi</h2>
+            <p>Ada 3 langkah mudah untuk menambahkan chatbot AI ke website PHP MySQL Anda:</p>
+            
+            <ol class="steps">
+                <li>
+                    <strong>Upload file chatbot ke server hosting</strong>
+                    <p>Download file goa-chatbot-embed.js dan upload ke folder assets website Anda.</p>
+                </li>
+                <li>
+                    <strong>Update konfigurasi API</strong>
+                    <p>Ubah API endpoint URL agar terhubung dengan server chatbot.</p>
+                </li>
+                <li>
+                    <strong>Tambah satu baris script ke HTML</strong>
+                    <p>Masukkan satu tag &lt;script&gt; sebelum closing &lt;/body&gt; tag.</p>
+                </li>
+            </ol>
+        </div>
+        
+        <!-- Section 2 -->
+        <div class="section">
+            <h2>📂 Struktur File di Server</h2>
+            <p>Berikut adalah struktur folder yang disarankan:</p>
+            
+            <div class="code-block"><code>your-hosting/
+├── public_html/
+│   ├── index.php                    (Halaman utama)
+│   ├── about.php                    (Halaman about)
+│   ├── contact.php                  (Halaman kontak)
+│   ├── assets/
+│   │   ├── goa-chatbot-embed.js    ← Letakkan file chatbot di sini
+│   │   ├── css/
+│   │   ├── js/
+│   │   └── images/
+│   ├── database/
+│   │   └── config.php
+│   └── ... file lainnya
+</code></div>
+
+            <div class="highlight">
+                <strong>💡 Tips:</strong> Pastikan folder assets sudah ada. Jika belum, buat folder baru via cPanel File Manager.
+            </div>
+        </div>
+        
+        <!-- Section 3 -->
+        <div class="section">
+            <h2>🚀 Langkah 1: Upload File ke Server</h2>
+            
+            <h3 style="color: #666; margin-top: 20px;">Opsi A: Via cPanel File Manager</h3>
+            <ol class="steps">
+                <li>Login ke cPanel hosting Anda</li>
+                <li>Buka File Manager</li>
+                <li>Navigate ke public_html/assets/</li>
+                <li>Upload file goa-chatbot-embed.js</li>
+                <li>Selesai! ✅</li>
+            </ol>
+            
+            <h3 style="color: #666; margin-top: 20px;">Opsi B: Via FTP</h3>
+            <ol class="steps">
+                <li>Connect ke server via FTP (gunakan FileZilla atau Cyberduck)</li>
+                <li>Navigate ke /public_html/assets/</li>
+                <li>Drag & drop file goa-chatbot-embed.js</li>
+                <li>Wait for upload complete</li>
+                <li>Selesai! ✅</li>
+            </ol>
+        </div>
+        
+        <!-- Section 4 -->
+        <div class="section">
+            <h2>⚙️ Langkah 2: Update Konfigurasi API</h2>
+            
+            <p>Anda perlu mengubah URL API endpoint agar chatbot terhubung ke server backend.</p>
+            
+            <h3 style="color: #666; margin-top: 20px;">Opsi A: Server Lokal (Testing Saja)</h3>
+            <p>Jika server FastAPI berjalan di mesin lokal Anda:</p>
+            
+            <div class="code-block"><code>// Di dalam goa-chatbot-embed.js, cari CONFIG:
+const CONFIG = {
+    API_URL: 'http://127.0.0.1:5000/chat',
+    TIMEOUT: 30000
+};
+</code></div>
+            
+            <div class="highlight">
+                <strong>⚠️ Penting:</strong> Ini hanya untuk testing lokal. Tidak akan bekerja di production/hosting.
+            </div>
+            
+            <h3 style="color: #666; margin-top: 20px;">Opsi B: VPS/Server Terpisah (Production) ⭐ RECOMMENDED</h3>
+            <p>Deploy backend ke VPS sendiri dan gunakan domain yang sudah di-point:</p>
+            
+            <div class="code-block"><code>const CONFIG = {
+    API_URL: 'https://api.yourdomain.com/chat',
+    TIMEOUT: 30000
+};
+</code></div>
+            
+            <table>
+                <tr>
+                    <th>Type</th>
+                    <th>URL Format</th>
+                    <th>Kegunaan</th>
+                </tr>
+                <tr>
+                    <td>Local Development</td>
+                    <td>http://127.0.0.1:5000/chat</td>
+                    <td>Testing di komputer lokal</td>
+                </tr>
+                <tr>
+                    <td>VPS dengan IP</td>
+                    <td>https://123.45.67.89:5000/chat</td>
+                    <td>Production dengan IP langsung</td>
+                </tr>
+                <tr>
+                    <td>VPS dengan Domain</td>
+                    <td>https://api.example.com/chat</td>
+                    <td>Production dengan domain (recommended)</td>
+                </tr>
+            </table>
+        </div>
+        
+        <!-- Section 5 -->
+        <div class="section">
+            <h2>📝 Langkah 3: Tambah Script ke Website</h2>
+            
+            <p>Ini adalah langkah paling penting! Tambahkan satu baris kode ini ke semua halaman website Anda.</p>
+            
+            <h3 style="color: #666; margin-top: 20px;">Metode A: Di Template Utama (Best Practice)</h3>
+            <p>Tambahkan sebelum closing &lt;/body&gt; tag di template utama Anda:</p>
+            
+            <div class="code-block"><code>&lt;!-- footer.php atau template utama --&gt;
+&lt;footer&gt;
+    &lt;p&gt;&copy; 2026 My Website&lt;/p&gt;
+&lt;/footer&gt;
+
+&lt;!-- Chatbot Widget --&gt;
+&lt;script src="/assets/goa-chatbot-embed.js"&gt;&lt;/script&gt;
+
+&lt;/body&gt;
+&lt;/html&gt;
+</code></div>
+            
+            <h3 style="color: #666; margin-top: 20px;">Metode B: Di Setiap Halaman PHP</h3>
+            <p>Jika tidak pakai template, tambahkan di setiap file PHP:</p>
+            
+            <div class="code-block"><code>&lt;?php
+// ... code PHP Anda
+?&gt;
+
+&lt;!-- HTML content --&gt;
+&lt;h1&gt;Halaman Saya&lt;/h1&gt;
+&lt;p&gt;Konten halaman...&lt;/p&gt;
+
+&lt;!-- Chatbot Widget --&gt;
+&lt;script src="/assets/goa-chatbot-embed.js"&gt;&lt;/script&gt;
+
+&lt;/body&gt;
+&lt;/html&gt;
+</code></div>
+            
+            <h3 style="color: #666; margin-top: 20px;">Metode C: Conditional (Opsional)</h3>
+            <p>Jika ingin chatbot hanya di beberapa halaman tertentu:</p>
+            
+            <div class="code-block"><code>&lt;?php
+// Flag untuk enable/disable chatbot per halaman
+$show_chatbot = true;  // ubah ke false jika ingin matikan di halaman ini
+?&gt;
+
+&lt;!-- HTML content --&gt;
+
+&lt;!-- Chatbot Widget --&gt;
+&lt;?php if($show_chatbot): ?&gt;
+    &lt;script src="/assets/goa-chatbot-embed.js"&gt;&lt;/script&gt;
+&lt;?php endif; ?&gt;
+
+&lt;/body&gt;
+</code></div>
+        </div>
+        
+        <!-- Section 6 -->
+        <div class="section">
+            <h2>💻 Contoh Implementasi Lengkap</h2>
+            
+            <h3 style="color: #666; margin-top: 20px;">Website Sederhana</h3>
+            
+            <div class="code-block"><code>&lt;!DOCTYPE html&gt;
+&lt;html lang="id"&gt;
+&lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
+    &lt;title&gt;Toko Online Saya&lt;/title&gt;
+    &lt;style&gt;
+        body { font-family: Arial; margin: 0; }
+        .container { max-width: 1200px; margin: 0 auto; padding: 20px; }
+    &lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;header&gt;
+        &lt;h1&gt;Toko Online Saya&lt;/h1&gt;
+    &lt;/header&gt;
+    
+    &lt;div class="container"&gt;
+        &lt;h2&gt;Selamat Datang&lt;/h2&gt;
+        &lt;p&gt;Belanja produk berkualitas dengan harga terjangkau...&lt;/p&gt;
+    &lt;/div&gt;
+    
+    &lt;footer&gt;
+        &lt;p&gt;&copy; 2026 My Store&lt;/p&gt;
+    &lt;/footer&gt;
+    
+    &lt;!-- Chatbot Widget --&gt;
+    &lt;script src="/assets/goa-chatbot-embed.js"&gt;&lt;/script&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+</code></div>
+            
+            <h3 style="color: #666; margin-top: 20px;">Website dengan Database</h3>
+            
+            <div class="code-block"><code>&lt;?php
+// Koneksi database
+$conn = new mysqli("localhost", "root", "password", "my_db");
+
+// Get data dari database
+$result = $conn->query("SELECT * FROM pages WHERE id = 1");
+$page = $result->fetch_assoc();
+?&gt;
+
+&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;head&gt;
+    &lt;title&gt;&lt;?php echo $page['title']; ?&gt;&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;h1&gt;&lt;?php echo $page['title']; ?&gt;&lt;/h1&gt;
+    &lt;p&gt;&lt;?php echo $page['content']; ?&gt;&lt;/p&gt;
+    
+    &lt;footer&gt;
+        &lt;p&gt;&copy; 2026&lt;/p&gt;
+    &lt;/footer&gt;
+    
+    &lt;!-- Chatbot Widget --&gt;
+    &lt;script src="/assets/goa-chatbot-embed.js"&gt;&lt;/script&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+</code></div>
+        </div>
+        
+        <!-- Section 7 -->
+        <div class="section">
+            <h2>✅ Testing & Verification</h2>
+            
+            <h3 style="color: #666; margin-top: 20px;">Checklist:</h3>
+            <ul style="margin: 20px 0; padding-left: 20px;">
+                <li>✅ File goa-chatbot-embed.js sudah uploaded ke /assets/</li>
+                <li>✅ Path di script tag benar: /assets/goa-chatbot-embed.js</li>
+                <li>✅ API_URL sudah di-update di dalam file</li>
+                <li>✅ Backend FastAPI sedang running</li>
+                <li>✅ CORS enabled di backend (app.py)</li>
+                <li>✅ Script tag sudah ditambahkan ke website</li>
+                <li>✅ Browser cache di-clear (Ctrl+Shift+Delete)</li>
+            </ul>
+            
+            <h3 style="color: #666; margin-top: 20px;">Testing Steps:</h3>
+            <ol class="steps">
+                <li>
+                    Buka website Anda di browser
+                    <div class="info-box">URL: https://yourdomain.com</div>
+                </li>
+                <li>
+                    Cari robot emoji 🤖 di pojok kanan bawah
+                    <div class="info-box">Jika terlihat, langkah sudah benar ✅</div>
+                </li>
+                <li>
+                    Klik tombol robot untuk membuka chat
+                </li>
+                <li>
+                    Ketik pesan dan kirim
+                    <div class="info-box">Jika chatbot reply, integrasi berhasil! 🎉</div>
+                </li>
+                <li>
+                    Buka DevTools (F12) untuk check error
+                </li>
+            </ol>
+        </div>
+        
+        <!-- Section 8 -->
+        <div class="section">
+            <h2>❌ Troubleshooting</h2>
+            
+            <table>
+                <tr>
+                    <th>Problem</th>
+                    <th>Solution</th>
+                </tr>
+                <tr>
+                    <td>Chatbot tidak muncul</td>
+                    <td>
+                        - Cek console (F12) untuk error<br>
+                        - Verifikasi path file /assets/goa-chatbot-embed.js<br>
+                        - Refresh browser (Ctrl+F5)
+                    </td>
+                </tr>
+                <tr>
+                    <td>Chat tidak bisa dikirim</td>
+                    <td>
+                        - Check API_URL di CONFIG<br>
+                        - Pastikan backend running<br>
+                        - Verify CORS headers<br>
+                        - Check network tab di console
+                    </td>
+                </tr>
+                <tr>
+                    <td>Error 404 saat chat</td>
+                    <td>
+                        - Endpoint URL tidak benar<br>
+                        - Backend tidak running<br>
+                        - Wrong port number
+                    </td>
+                </tr>
+                <tr>
+                    <td>CORS Error</td>
+                    <td>
+                        - Enable CORS di app.py<br>
+                        - Check origin header<br>
+                        - Verify domain whitelist
+                    </td>
+                </tr>
+                <tr>
+                    <td>Charset issue (teks jadi ???)</td>
+                    <td>
+                        - Set meta charset utf-8<br>
+                        - Add PHP header: content-type utf-8<br>
+                        - Check database encoding
+                    </td>
+                </tr>
+            </table>
+        </div>
+        
+        <!-- Section 9 -->
+        <div class="section">
+            <h2>🔐 Production Checklist</h2>
+            
+            <ul style="margin: 20px 0; padding-left: 20px;">
+                <li>✅ Gunakan HTTPS (SSL Certificate)</li>
+                <li>✅ API URL menggunakan HTTPS juga</li>
+                <li>✅ Setup domain pointing ke backend</li>
+                <li>✅ Enable rate limiting di backend</li>
+                <li>✅ Setup monitoring/logging</li>
+                <li>✅ Configure firewall rules</li>
+                <li>✅ Regular backup database</li>
+                <li>✅ Setup auto-restart service</li>
+                <li>✅ Test pada berbagai browser</li>
+                <li>✅ Test responsive di mobile</li>
+            </ul>
+            
+            <a href="#" class="demo-btn">📖 Baca Panduan Lengkap</a>
+        </div>
+    </div>
+    
+    <footer>
+        <p>🤖 Goa Terawang Chatbot Integration Guide | Version 1.0 | April 2026</p>
+        <p>Untuk pertanyaan lebih lanjut, hubungi support team.</p>
+    </footer>
+    
+    <!-- Chatbot Widget (Contoh) -->
+    <script src="assets/goa-chatbot-embed.js"></script>
+</body>
+</html>

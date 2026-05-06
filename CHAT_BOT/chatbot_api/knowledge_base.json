@@ -1,0 +1,58 @@
+{
+  "sapaan": {
+    "indo": "Halo 👋 Selamat datang di Goa Terawang!\n\nSaya adalah chatbot yang siap membantu Anda. Saya dapat berkomunikasi dalam 2 bahasa:\n🇮🇩 Bahasa Indonesia\n🇯🇼 Bahasa Jawa\n\nAda yang bisa saya bantu? Silakan tanyakan tentang:\n Harga tiket dan tarif\n Fasilitas wisata\n Paket wisata tersedia\n Lokasi dan cara sampai\n Informasi parkir\n Kontak kami\n Jam buka"
+  ,
+    "jawa": "Halo 👋 Sugeng rawuh ing Goa Terawang!\n\nAku minangka chatbot ingkang siap mbantu kowe. Aku bisa berkomunikasi ngangge 2 bahasa:\n🇮🇩 Bahasa Indonesia\n🇯🇼 Bahasa Jawa\n\nAna sing bisa kula bantu? Mangga pitakaken babaran:\n Rego tiket lan tarif\n Fasilitas wisata\n Paket wisata ingkang ana\n Lokasi lan cara sampai\n Informasi parkir\n Kontak kita\n Jam buka"
+  },
+
+  "paket_wisata": {
+    "indo": "PAKET_WISATA_MENU",
+    "jawa": "PAKET_WISATA_MENU"
+  },
+
+  "harga_tiket": {
+    "indo": "💰 Harga Tiket Masuk Goa Terawang:\n\n Dewasa: Rp 10.000 per orang\n\n Anak < 5 tahun: GRATIS\n\n🅿️ Parkir:\n Motor: Rp 2.000\n Mobil: Rp 5.000\n Bus: Rp 10.000",
+    "jawa": "💰 Rego Tiket Mlebu Goa Terawang:\n\n Tiket Wong Diwasa: Rp 10.000 saben wong\n\n Anak < 5 taun: GRATIS\n\n🅿️ Parkir:\n Motor: Rp 2.000\n Mobil: Rp 5.000\n Bus: Rp 10.000"
+  },
+
+  "fasilitas": {
+    "indo": "🏛️ Fasilitas di Goa Terawang:\n\n Area Parkir Luas - Aman dan Tercover\n Toilet Umum - Bersih dan Terawat\n Mushola - Untuk beribadah\n Resto - Menyediakan makanan & minuman\n Pendopo - Tempat istirahat berteduh\n Area Foto - Spot foto instagramable\n Guide/Pemandu - Tersedia untuk tur gua",
+    "jawa": "🏛️ Fasilitase ing Goa Terawang:\n\n Parkiran Amba - Aman lan Tercover\n Toilet Umum - Resik lan Terawat\n Mushola - Kanggo sholat\n Warung Makan - Nyedhiyakake panganan & unjukan\n Pendopo - Panggonan istirahat berteduh\n Area Foto - Panggonan foto rame\n Pamandu/Guide - Nyedhiyakake kanggo tur gua"
+  },
+
+  "lokasi": {
+    "indo": "📍 Lokasi Goa Terawang:\n\nAlamat: Area Persawahan , Desa Kedungwungu, Kecamatan Todanan, Kabupaten Blora\n\n Jalan: Aspal, mudah dijangkau",
+    "jawa": "📍 Panggonane Goa Terawang:\n\nAlamate: Area Persawahan , Desa Kedungwungu, Kecamatan Todanan, Kabupaten Blora\n\n Dalan: Aspal, gampang dijangkau"
+  },
+
+  "parkir": {
+    "indo": "🅿️ Informasi Parkir:\n\n📍 Lokasi: Depan pintu masuk utama\n\n💰 Harga:\n Motor: Rp 2.000\n Mobil: Rp 5.000\n Bus: Rp 10.000\n\n✅ Keamanan:\n Dijaga petugas  \n Area aman dan terang",
+    "jawa": "🅿️ Informasi Parkir:\n\n📍 Panggonane: Ngarep lawang mlebu utama\n\n💰 Rego:\n Motor: Rp 2.000\n Mobil: Rp 5.000\n Bus: Rp 10.000\n\n✅ Keamanan:\n Dijaga petugas \n Area aman lan terang"
+  },
+
+  "kontak": {
+    "indo": "📞 Hubungi Kami:\n\n📱 WhatsApp: +62 812-3456-7890\n📞 Telepon: +62 274-123456\n📧 Email: goaterawang@gmail.com\n\n🕐 Jam Operasional: Senin-Minggu 08:00 - 21:00",
+    "jawa": "📞 Hubungi Kami:\n\n📱 WhatsApp: +62 812-3456-7890\n📞 Telepon: +62 274-123456\n📧 Email: goaterawang@gmail.com\n\n🕐 Jam Operasional: Senin-Minggu 08:00 - 21:00"
+  },
+  "jam_buka": {
+    "indo": "🕐 Jam Operasional Goa Terawang:\n\n📅 Hari: Senin - Minggu (Buka setiap hari)\n⏰ Jam: 08:00 - 21:00 WIB\n\n🎫 Tiket penjualan: Jam 08:00 - 21:00\n📞 Hubungi kami untuk informasi lebih lanjut",
+    "jawa": "🕐 Jam Operasional Goa Terawang:\n\n📅 Dinten: Senin - Minggu (Buka saben dinten)\n⏰ Jam: 08:00 - 21:00 WIB\n\n🎫 Tiket penjualan: Jam 08:00 - 21:00\n📞 Hubungi kami kanggo informasi luwih lengkap"
+  },
+   "about": {
+    "indo": "🗻 Tentang Goa Terawang:\n\nGoa Terawang adalah destinasi wisata alam yang menakjubkan berlokasi di Area Persawahan, Desa Kedungwungu, Kecamatan Todanan, Kabupaten Blora.\n\n✨ Keunikan Kami:\n Gua alami dengan formasi stalakmit dan stalaktit yang indah\n Pemandangan alam yang spektakuler\n Cocok untuk edukasi, rekreasi, dan petualangan\n Fasilitas lengkap dan terawat\n Guide profesional dan berpengalaman\n Lokasi strategis dan mudah diakses\n\n👥 Kami melayani:\n Rombongan keluarga\n Kelompok edukasi sekolah\n Grup wisata khusus\n Event olahraga dan komunitas\n\n🎯 Misi Kami:\nMenyediakan pengalaman wisata berkualitas yang menggabungkan keindahan alam, edukasi, dan rekreasi yang aman dan menyenangkan bagi semua pengunjung.\n\n📞 Hubungi kami untuk pengalaman wisata terbaik!",
+    "jawa": "🗻 Babaran Goa Terawang:\n\nGoa Terawang minangka destinasi wisata alam ingkang menakjubkan, wonten ing Area Persawahan, Desa Kedungwungu, Kecamatan Todanan, Kabupaten Blora.\n\n✨ Kakasaktan Kami:\n Gua alami ngangge formasi batu ingkang indah\n Pemandangan alam ingkang spektakuler\n Cocok kanggo edukasi, rekreasi, lan petualangan\n Fasilitas lengkap lan terawat\n Guide profesional lan berpengalaman\n Lokasi strategis lan gampang dijangkau\n\n👥 Kami melayani:\n Rombongan keluarga\n Kelompok edukasi sekolah\n Grup wisata khusus\n Event olahraga lan komunitas\n\n🎯 Misi Kami:\nNyedhiyakake pengalaman wisata berkualitas ingkang ngabungake keindahan alam, edukasi, lan rekreasi ingkang aman lan menyenangkan kanggo kabeh pengunjung.\n\n📞 Hubungi kami kanggo pengalaman wisata terbaik!"
+  },
+  "wahana":{
+    "indo": "🎢 Wahana Wisata di Goa Terawang:\n\n1. Wahana Rainbow Slide: Bagi pengunjung yang ingin memacu adrenalin dan keberanian, tersedia wahana rainbow slide dengan harga Rp 10.000/orang, satu ban, dan satu seluncuran. Diperbolehkan 1 ban untuk 2 orang khusus anak-anak.\n2.  Wahana Kolam Keceh: kolam khusus untuk anak-anak, dengan biaya 5k/orang\n3. Wahana Kereta Donkey: wahana untuk anak dan orang dewasa dengan harga 10k/orang.\n4. Wahana ATV:Bagi pengunjung yang mencari pengalaman petualangan, tersedia wahana ATV yang menawarkan sensasi berkendara di medan yang menantang. Fasilitas ini mencakup penyewaan ATV dengan Harga Sewa Rp. 25.000/ATV, diperbolehkan boncengan maksimal 2 orang.\n5. Wahana Jeep:Mengelilingi area hutan yang ada di Goa Terawang",
+    "jawa": "🎢 Wahana Wisata ing Goa Terawang:\n\n1. Wahana Rainbow Slide: Kanggo pengunjung ingkang pengen merangsang adrenalin lan keberanian, wonten wahana rainbow slide ngangge rego Rp 10.000/wong, siji ban, lan siji seluncuran. Diperbolehkan 1 ban kanggo 2 wong khusus anak-anak.\n2. Wahana Kolam Keceh: Kolam khusus kanggo anak-anak, ngangge biaya 5k/wong.\n3. Wahana Kereta Donkey: Wahana kanggo anak lan wong diwasa ngangge rego 10k/wong.\n4. Wahana ATV: Kanggo pengunjung ingkang nggoleki pengalaman petualangan, wonten wahana ATV ingkang nawakake sensasi berkendara ing medan ingkang menantang. Fasilitas iki nyakup penyewaan ATV ngangge Rego Sewa Rp. 25.000/ATV, diperbolehkan boncengan maksimal 2 wong.\n5. Wahana Jeep: Mengelilingi area hutan ingkang ana ing Goa Terawang"
+  },
+   "penutup": {
+    "indo": "Sama-sama! 😊 Terima kasih telah mengunjungi Goa Terawang. Jika ada pertanyaan lain, jangan ragu untuk bertanya 🙏",
+    "jawa": "Sami-sami! 😊 Matur nuwun sampun dugi ing Goa Terawang. Menawi ana pitakon liyane, mangga lengkapi pitakaken 🙏"
+  },
+
+  "unknown": {
+    "indo": "Maaf, saya tidak mengerti pertanyaan Anda. 😕\n\nSaya bisa membantu tentang:\n Harga tiket\n Fasilitas\n Paket wisata\n Lokasi\n Parkir\n Kontak\nJam Buka\ndan seputar infromasi Goa Terawang",
+    "jawa": "Nuwun sewu, saya ora mudeng pitakon kowe. 😕\n\nAku bisa mbantu babaran:\n Rego tiket\n Fasilitas\n Paket wisata\n Lokasi\n Parkir\n Kontak\nJam Buka\nlan  Infromasi Goa Terawang"
+  }
+}
